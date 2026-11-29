@@ -4544,14 +4544,14 @@
     },
     {
       "path": "apps/web/package.json",
-      "source_sha256": "016e21491e10a5205a026a6fa7b6af3d38c8c8efbb795e3be055739ba39e4e84",
-      "sha256": "016e21491e10a5205a026a6fa7b6af3d38c8c8efbb795e3be055739ba39e4e84",
+      "source_sha256": "9675c6aedcfb45d7dea756f40694dec69ebec702fb544a5ff15707aa8df44022",
+      "sha256": "9675c6aedcfb45d7dea756f40694dec69ebec702fb544a5ff15707aa8df44022",
       "bytes": 570
     },
     {
       "path": "apps/web/pnpm-lock.yaml",
-      "source_sha256": "1bdb1fab8cffc2aabc06e4fb6f96f5f7b59493f338f57c32abbd4a94864b860c",
-      "sha256": "1bdb1fab8cffc2aabc06e4fb6f96f5f7b59493f338f57c32abbd4a94864b860c",
+      "source_sha256": "a6ee0508ec7c4ea61d3143199819401de5cb7f9d97611b424ce2c81e30ad8a65",
+      "sha256": "a6ee0508ec7c4ea61d3143199819401de5cb7f9d97611b424ce2c81e30ad8a65",
       "bytes": 141452
     },
     {
