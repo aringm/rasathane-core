@@ -20,8 +20,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "source_sha256": "c2e724f897b74b6bc4de7fe73faffab3e1dcc8aae02a009fdaaf66e369884b4a",
-      "sha256": "c2e724f897b74b6bc4de7fe73faffab3e1dcc8aae02a009fdaaf66e369884b4a",
+      "source_sha256": "5b0bf3758703bb652c322c42bddc29da72c422f21febdd39873e520f92e6e961",
+      "sha256": "5b0bf3758703bb652c322c42bddc29da72c422f21febdd39873e520f92e6e961",
       "bytes": 3958
     },
     {
@@ -4544,15 +4544,15 @@
     },
     {
       "path": "apps/web/package.json",
-      "source_sha256": "b02e7997c4666f2fd631e89c31b19b7b25e7f464696b5440f3f6bbcbc8567482",
-      "sha256": "b02e7997c4666f2fd631e89c31b19b7b25e7f464696b5440f3f6bbcbc8567482",
+      "source_sha256": "8e55436645cb6a15cd993fce6bbc3917f8500babefba014532416493d4b423e1",
+      "sha256": "8e55436645cb6a15cd993fce6bbc3917f8500babefba014532416493d4b423e1",
       "bytes": 570
     },
     {
       "path": "apps/web/pnpm-lock.yaml",
-      "source_sha256": "4914251f96e3800ffcd5c364c20ab413db4a643e48131b13e33f83a6598ce33f",
-      "sha256": "4914251f96e3800ffcd5c364c20ab413db4a643e48131b13e33f83a6598ce33f",
-      "bytes": 141452
+      "source_sha256": "fcbec264c569694dae0cd4b171f3cc61a57bc2032e7c3b4a1055166d08d17d90",
+      "sha256": "fcbec264c569694dae0cd4b171f3cc61a57bc2032e7c3b4a1055166d08d17d90",
+      "bytes": 146117
     },
     {
       "path": "apps/web/pnpm-workspace.yaml",
